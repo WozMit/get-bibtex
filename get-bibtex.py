@@ -333,7 +333,7 @@ def gen_doc_zb_json(json_doc):
             document['howpublished'] = re.sub(r'\s+\(\d+\)\.?$', '', json_doc['source']['source'])
     if not document.get('doi') and document.get('url', '').startswith('https://arxiv.org/abs/'):
         document['doi'] = "10.48550/arXiv." + document['url'][22:]
-        document['citekey'] = document['citekey'] + document['year'][2:]
+    document['citekey'] = document['citekey'] + document['year'][2:]
     return document
 
 
